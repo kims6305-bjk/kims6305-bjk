@@ -27,6 +27,8 @@
 ## Featured Repositories
 
 <p align="center">
+  <a href="https://github.com/kims6305-bjk/remote-disk-scope"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kims6305-bjk&repo=remote-disk-scope&theme=github_dark&hide_border=true" alt="remote-disk-scope" width="49%" /></a>
+  <a href="https://github.com/kims6305-bjk/winbox-mcp"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kims6305-bjk&repo=winbox-mcp&theme=github_dark&hide_border=true" alt="winbox-mcp" width="49%" /></a>
   <a href="https://github.com/kims6305-bjk/pareto-measurement-gates"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kims6305-bjk&repo=pareto-measurement-gates&theme=github_dark&hide_border=true" alt="pareto-measurement-gates" width="49%" /></a>
   <a href="https://github.com/kims6305-bjk/app-security-guardian"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kims6305-bjk&repo=app-security-guardian&theme=github_dark&hide_border=true" alt="app-security-guardian" width="49%" /></a>
   <a href="https://github.com/kims6305-bjk/aside-combination-jev"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kims6305-bjk&repo=aside-combination-jev&theme=github_dark&hide_border=true" alt="aside-combination-jev" width="49%" /></a>
@@ -158,6 +160,28 @@ n8n에서 내보낸 워크플로우를 n8n 서버 없이 도는 **Hermes·Claude
 - 스텁·축소된 노드는 전부 `warnings.json`에 기록, 테스트 289개
 - 한계 명시: LLM 코드는 컴파일돼도 논리가 틀릴 수 있어 실행 전 검토 필요, 자격증명은 자리표시자만 생성
 
+### [Remote Disk Scope](https://github.com/kims6305-bjk/remote-disk-scope)
+
+원격 PC에 별도 도구를 설치하지 않고 SSH로 디스크를 분석하고, 파일을 지우지 않고 이동만 하는 정리 도구입니다. Python 표준 라이브러리만 사용합니다.
+
+- 경로·크기·수정시각 스냅샷으로 큰 폴더·파일 찾기, 조건 검색, 시점 간 변화 비교
+- 카테고리·연도별 정리와 SHA-256 기반 중복 판정, 삭제 대신 `_삭제후보`로 이동
+- 기본은 미리보기, `--apply`로만 이동하며 덮어쓰기 방지·이동 로그·`undo` 제공
+- 프로젝트·프로그램 폴더는 통째로 취급하고 메신저·최근 변경 항목은 보존
+- 분석·정리 자체검사와 의도적으로 버그를 심는 변이 검사 포함
+- 한계 명시: 대상에 SSH·Python 필요. 크기는 실제 점유량이 아닌 논리 크기이며 스냅샷 전체를 메모리에 적재. 폴더 단위 되돌리기는 자체검사만 완료했고, macOS·Linux 원격 대상은 미실측
+
+### [Winbox MCP](https://github.com/kims6305-bjk/winbox-mcp)
+
+맥·리눅스의 AI 에이전트가 SSH로 일회용 Windows 샌드박스를 제어해, 설치기 시험과 실행 전후 변화 관찰을 수행하는 MCP 서버입니다. Python 표준 라이브러리와 PowerShell만 사용합니다.
+
+- 부팅·초기화·실행·파일 반입/반출·화면 캡처 등 MCP 도구 11개
+- `box_trial`로 새 샌드박스 → 설치·실행 → 전후 스냅샷 비교를 한 번에 반복
+- 파일·레지스트리·COM·서비스·예약작업·프로세스·TCP·DNS 변화 관찰
+- 호스트 수신 포트 없이 SSH 표준입출력과 공유 폴더 우편함으로 통신, 네트워크를 끈 샌드박스도 지원
+- 여러 에이전트의 동시 사용을 전역 잠금·대기열로 조정하고 종료 시 샌드박스 폐기
+- 한계 명시: Windows Sandbox 지원 에디션과 호스트 콘솔 로그인 필요. UI 자동화·Office는 미포함이며 엑셀 안의 애드인 구동은 미실측. 샌드박스 탈출 방어를 보장하지 않아 진짜 악성코드는 전용 분석 PC에서 다뤄야 함
+
 ## How I Work
 
 ```text
@@ -208,6 +232,8 @@ I majored in accounting and hold a master's degree in big data. Since July 2017 
 - **KRW valuation toolkit** *(private repo)* — QuantLib-based valuation engines plus an independent, reproducible check of bank FX forward / cross-currency swap statements from public market data (a reviewer's tool, not a valuation of record).
 - **Agent safety tooling** — fail-closed browser action receipts, local-only app security checks, a guarded ChatGPT-web Git writer, and an MCP gateway that shares one logged-in browser across agents behind a human approval gate the agent can't approve itself.
 - **n8n to Agent Conversion** — a CLI that turns n8n workflows into Hermes / Claude Code skills: deterministic templates first, an OAuth-logged-in agent CLI (no API key) only for the rest.
+- **[Remote Disk Scope](https://github.com/kims6305-bjk/remote-disk-scope)** — SSH-based disk snapshots, search and move-only organization with preview, duplicate detection and undo; no extra target-side tool installation, but SSH and Python are required. Remote macOS/Linux targets and real-device folder undo remain unverified.
+- **[Winbox MCP](https://github.com/kims6305-bjk/winbox-mcp)** — an SSH/stdIO MCP server for disposable Windows Sandbox trials, before/after snapshots and network-off execution; requires a supported Windows edition and a logged-in host desktop. Office add-in execution is unverified, and this is not a malware-containment guarantee.
 
 Every public repo states its limits. Internal data and endpoints are never published; portfolios use synthetic data and anonymized results only. Private repositories are available on request.
 
