@@ -36,6 +36,7 @@
   <a href="https://github.com/kims6305-bjk/kakao-agent-router"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kims6305-bjk&repo=kakao-agent-router&theme=github_dark&hide_border=true" alt="kakao-agent-router" width="49%" /></a>
   <a href="https://github.com/kims6305-bjk/aside-mcp-gateway"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kims6305-bjk&repo=aside-mcp-gateway&theme=github_dark&hide_border=true" alt="aside-mcp-gateway" width="49%" /></a>
   <a href="https://github.com/kims6305-bjk/n8n-to-agent-conversion"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kims6305-bjk&repo=n8n-to-agent-conversion&theme=github_dark&hide_border=true" alt="n8n-to-agent-conversion" width="49%" /></a>
+  <a href="https://github.com/kims6305-bjk/cinematic-html-deck"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kims6305-bjk&repo=cinematic-html-deck&theme=github_dark&hide_border=true" alt="cinematic-html-deck" width="49%" /></a>
 </p>
 
 ## Selected Work
@@ -48,6 +49,18 @@
 - 계기 검침 3회 판정에서 SPLIT 0/55
 - 진단 비용 1,650콜 → 165콜
 - 효과가 없던 메인 프로브를 실제로 폐기한 전 과정 공개
+- 확증 실험 E5~E9(2026-11): 판정 절차 변경 후보 c401(주장 → 조건 분해 → 근거 문장 대조)이 약한 판정기(haiku)에서 기준선을 recall·specificity 두 축 모두 지배(문제집 3판에서 +12.5~15.0 / +10.2~10.9%p)
+- 한계 명시: 강한 판정기(sonnet·opus)는 기준선만으로 천장이라 **판정 불가** — 효과가 없다는 뜻이 아니라 이 문제군으로는 잴 수 없다는 뜻
+
+### [Cinematic HTML Deck](https://github.com/kims6305-bjk/cinematic-html-deck)
+
+발표자료를 **3D 장면으로 이루어진 HTML 파일 하나**로 만들고, 기계 검사를 거쳐 mp4로 녹화하는 에이전트 스킬입니다(Claude Code·Hermes 등 `SKILL.md`를 읽는 에이전트용).
+
+- **기준 모드:** 번들 엔진(셰이더 전환·카메라 패럴랙스·발표자 노트)을 재사용해 8~13개 장면 구성
+- **자유 모드:** 사실 목록만 고정하고 장면 수·은유·전환·사운드는 모델이 한 번의 긴 실행으로 결정
+- 장면별 프레임 캡처 → OCR → 화면의 숫자를 사실 목록과 양방향 대조(지어낸 숫자·빠진 사실)
+- 자동재생 검사와 mp4 녹화(1600×900, 30fps), 모바일 크기 프레임 캡처
+- 한계 명시: 기계 검사 통과는 렌더링과 숫자 일치만 뜻하며 보기 좋다는 보증이 아님. OCR 스크립트는 macOS 전용, Windows에서의 mp4 녹화와 Linux는 미실측. 자유 모드는 실행마다 결과가 다르고 `bypassPermissions`로 돌아 격리 폴더에서만 실행
 
 ### Accounting & Tax Intelligence Systems `Private`
 
@@ -232,6 +245,7 @@ I majored in accounting and hold a master's degree in big data. Since July 2017 
 - **KRW valuation toolkit** *(private repo)* — QuantLib-based valuation engines plus an independent, reproducible check of bank FX forward / cross-currency swap statements from public market data (a reviewer's tool, not a valuation of record).
 - **Agent safety tooling** — fail-closed browser action receipts, local-only app security checks, a guarded ChatGPT-web Git writer, and an MCP gateway that shares one logged-in browser across agents behind a human approval gate the agent can't approve itself.
 - **n8n to Agent Conversion** — a CLI that turns n8n workflows into Hermes / Claude Code skills: deterministic templates first, an OAuth-logged-in agent CLI (no API key) only for the rest.
+- **[Cinematic HTML Deck](https://github.com/kims6305-bjk/cinematic-html-deck)** — an agent skill that builds a presentation as one HTML file of 3D scenes, checks it by machine (every scene renders; on-screen numbers are OCR-compared with the fact list in both directions) and records it to mp4. A passing check does not mean the deck looks good; the OCR script is macOS only.
 - **[Remote Disk Scope](https://github.com/kims6305-bjk/remote-disk-scope)** — SSH-based disk snapshots, search and move-only organization with preview, duplicate detection and undo; no extra target-side tool installation, but SSH and Python are required. Remote macOS/Linux targets and real-device folder undo remain unverified.
 - **[Winbox MCP](https://github.com/kims6305-bjk/winbox-mcp)** — an SSH/stdIO MCP server for disposable Windows Sandbox trials, before/after snapshots and network-off execution; requires a supported Windows edition and a logged-in host desktop. Office add-in execution is unverified, and this is not a malware-containment guarantee.
 
