@@ -255,7 +255,7 @@ DOMAIN FIRST  →  SOURCE OF TRUTH  →  SMALL BUILD  →  REAL MEASUREMENT  →
 
 `K-IFRS` · `accounting automation` · `tax AI` · `DART / XBRL` · `AI agents` · `MCP servers` · `Claude Code skills` · `Hermes Agent` · `LLM evaluation` · `browser & Android automation`
 
-I majored in accounting and hold a master's degree in big data. Since July 2017 I have worked in accounting and tax (8 years 5 months of active experience), covering financial closing, DART/XBRL disclosure, tax and internal control at a KOSPI-listed company, and working as a data analyst on outside projects. I turn business problems into data analysis and working AI systems, and I value **official sources, reproducible measurement and real execution results** over feature counts.
+I majored in accounting and hold a master's degree in big data. Since July 2017 I have worked in accounting and tax (9 years of active experience), covering financial closing, DART/XBRL disclosure, tax and internal control at a KOSPI-listed company, and working as a data analyst on outside projects. I turn business problems into data analysis and working AI systems, and I value **official sources, reproducible measurement and real execution results** over feature counts.
 
 - **Pareto Measurement Gates** — a public harness that measures quality and cost together to decide whether a verification layer is kept, reduced or removed (pre-registration → blind scoring → statistical verdict).
 - **Accounting & tax intelligence** *(private repo)* — cited answers grounded in K-IFRS, tax law, rulings and interpretations, measured with gold sets and replays.
