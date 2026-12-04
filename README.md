@@ -16,6 +16,8 @@
 **KOSPI D사 결산 담당 · 프로젝트 기반 데이터 애널리스트**  
 **회계·세무 도메인 × 빅데이터 분석 × 실전 AI 자동화**
 
+`K-IFRS` · `회계 자동화` · `세무 AI` · `DART·XBRL` · `AI 에이전트` · `MCP 서버` · `Claude Code 스킬` · `Hermes Agent` · `LLM 평가` · `브라우저·안드로이드 자동화`
+
 학부에서 회계학을 전공했고, 최종학력은 빅데이터 석사입니다. 2017년 7월부터 회계·세무 실무를 수행해 온 10년차 실무자로, 휴직 등을 제외한 실경력은 9년 0개월입니다. 본업에서는 KOSPI D사의 결산·DART 공시(XBRL)·세무·내부통제를 담당하고, 외부 프로젝트에서는 데이터 애널리스트로 활동합니다. 업무 문제를 데이터로 분석하고 AI 시스템으로 구현하며, 기능의 수보다 **공식 근거, 재현 가능한 측정, 실제 실행 결과**를 중요하게 생각합니다.
 
 ## What I Do
@@ -37,6 +39,8 @@
   <a href="https://github.com/kims6305-bjk/aside-mcp-gateway"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kims6305-bjk&repo=aside-mcp-gateway&theme=github_dark&hide_border=true" alt="aside-mcp-gateway" width="49%" /></a>
   <a href="https://github.com/kims6305-bjk/n8n-to-agent-conversion"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kims6305-bjk&repo=n8n-to-agent-conversion&theme=github_dark&hide_border=true" alt="n8n-to-agent-conversion" width="49%" /></a>
   <a href="https://github.com/kims6305-bjk/cinematic-html-deck"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kims6305-bjk&repo=cinematic-html-deck&theme=github_dark&hide_border=true" alt="cinematic-html-deck" width="49%" /></a>
+  <a href="https://github.com/kims6305-bjk/adb-android-phone-agent-pilot"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kims6305-bjk&repo=adb-android-phone-agent-pilot&theme=github_dark&hide_border=true" alt="adb-android-phone-agent-pilot" width="49%" /></a>
+  <a href="https://github.com/kims6305-bjk/openworld-social-rpg"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kims6305-bjk&repo=openworld-social-rpg&theme=github_dark&hide_border=true" alt="openworld-social-rpg" width="49%" /></a>
 </p>
 
 ## Selected Work
@@ -61,6 +65,18 @@
 - 장면별 프레임 캡처 → OCR → 화면의 숫자를 사실 목록과 양방향 대조(지어낸 숫자·빠진 사실)
 - 자동재생 검사와 mp4 녹화(1600×900, 30fps), 모바일 크기 프레임 캡처
 - 한계 명시: 기계 검사 통과는 렌더링과 숫자 일치만 뜻하며 보기 좋다는 보증이 아님. OCR 스크립트는 macOS 전용, Windows에서의 mp4 녹화와 Linux는 미실측. 자유 모드는 실행마다 결과가 다르고 `bypassPermissions`로 돌아 격리 폴더에서만 실행
+
+### [AAPAP — ADB Android Phone Agent Pilot](https://github.com/kims6305-bjk/adb-android-phone-agent-pilot)
+
+AI 에이전트(또는 터미널의 사람)가 `adb`로 실제 안드로이드 폰을 쓰게 하는 도구입니다. 순수 Python 표준 라이브러리.
+
+- 앱 실행, 화면 텍스트 읽기, 라벨로 탭, 다국어 입력, 알림 읽기
+- 문자·메신저는 초안까지만, `send=True`일 때만 전송 / 송금은 확인 화면에서 멈추고 **사람이 인증**
+- 안 쓰는 앱 정리, 미디어 백업→검증→삭제, 앱 서랍 폴더 정리(Samsung One UI)
+
+### [Openworld Social RPG](https://github.com/kims6305-bjk/openworld-social-rpg)
+
+Three.js 오픈월드 소셜 RPG. WebSocket 멀티플레이어와 통합 서버(`server.cjs`) 포함.
 
 ### Accounting & Tax Intelligence Systems `Private`
 
@@ -237,6 +253,8 @@ DOMAIN FIRST  →  SOURCE OF TRUTH  →  SMALL BUILD  →  REAL MEASUREMENT  →
 **Year-end closing lead at a KOSPI-listed company · Project-based data analyst**
 **Accounting & tax domain × big data analytics × applied AI automation**
 
+`K-IFRS` · `accounting automation` · `tax AI` · `DART / XBRL` · `AI agents` · `MCP servers` · `Claude Code skills` · `Hermes Agent` · `LLM evaluation` · `browser & Android automation`
+
 I majored in accounting and hold a master's degree in big data. Since July 2017 I have worked in accounting and tax (8 years 5 months of active experience), covering financial closing, DART/XBRL disclosure, tax and internal control at a KOSPI-listed company, and working as a data analyst on outside projects. I turn business problems into data analysis and working AI systems, and I value **official sources, reproducible measurement and real execution results** over feature counts.
 
 - **Pareto Measurement Gates** — a public harness that measures quality and cost together to decide whether a verification layer is kept, reduced or removed (pre-registration → blind scoring → statistical verdict).
@@ -248,6 +266,8 @@ I majored in accounting and hold a master's degree in big data. Since July 2017 
 - **[Cinematic HTML Deck](https://github.com/kims6305-bjk/cinematic-html-deck)** — an agent skill that builds a presentation as one HTML file of 3D scenes, checks it by machine (every scene renders; on-screen numbers are OCR-compared with the fact list in both directions) and records it to mp4. A passing check does not mean the deck looks good; the OCR script is macOS only.
 - **[Remote Disk Scope](https://github.com/kims6305-bjk/remote-disk-scope)** — SSH-based disk snapshots, search and move-only organization with preview, duplicate detection and undo; no extra target-side tool installation, but SSH and Python are required. Remote macOS/Linux targets and real-device folder undo remain unverified.
 - **[Winbox MCP](https://github.com/kims6305-bjk/winbox-mcp)** — an SSH/stdIO MCP server for disposable Windows Sandbox trials, before/after snapshots and network-off execution; requires a supported Windows edition and a logged-in host desktop. Office add-in execution is unverified, and this is not a malware-containment guarantee.
+- **[AAPAP — ADB Android Phone Agent Pilot](https://github.com/kims6305-bjk/adb-android-phone-agent-pilot)** — lets an AI agent use a real Android phone over adb (launch apps, read the screen as text, tap by label, type any language). Messages send only with `send=True`; bank transfers stop at the confirm screen for human authentication. Pure Python stdlib.
+- **[Openworld Social RPG](https://github.com/kims6305-bjk/openworld-social-rpg)** — a Three.js open-world social RPG with WebSocket multiplayer.
 
 Every public repo states its limits. Internal data and endpoints are never published; portfolios use synthetic data and anonymized results only. Private repositories are available on request.
 
