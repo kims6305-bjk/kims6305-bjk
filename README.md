@@ -40,6 +40,7 @@
   <a href="https://github.com/kims6305-bjk/n8n-to-agent-conversion"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kims6305-bjk&repo=n8n-to-agent-conversion&theme=github_dark&hide_border=true" alt="n8n-to-agent-conversion" width="49%" /></a>
   <a href="https://github.com/kims6305-bjk/cinematic-html-deck"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kims6305-bjk&repo=cinematic-html-deck&theme=github_dark&hide_border=true" alt="cinematic-html-deck" width="49%" /></a>
   <a href="https://github.com/kims6305-bjk/adb-android-phone-agent-pilot"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kims6305-bjk&repo=adb-android-phone-agent-pilot&theme=github_dark&hide_border=true" alt="adb-android-phone-agent-pilot" width="49%" /></a>
+  <a href="https://github.com/kims6305-bjk/claude-duet-agent-bridge"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kims6305-bjk&repo=claude-duet-agent-bridge&theme=github_dark&hide_border=true" alt="claude-duet-agent-bridge" width="49%" /></a>
   <a href="https://github.com/kims6305-bjk/openworld-social-rpg"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kims6305-bjk&repo=openworld-social-rpg&theme=github_dark&hide_border=true" alt="openworld-social-rpg" width="49%" /></a>
 </p>
 
@@ -134,6 +135,15 @@ QuantLib 기반으로 원화 시장 평가 엔진을 묶고, 은행이 제시한
 - **webgpt/:** 로컬 페이지에서 웹 ChatGPT에 질문·테스트 주도 코드 작성·사용자 스킬 실행
 - 실패 가드 self-check와 happy-path E2E 테스트 포함
 - 한계 명시: `webgpt/`는 비공식 웹 UI 자동화라 약관 위반 위험이 있음
+
+### [Claude Duet Agent Bridge](https://github.com/kims6305-bjk/claude-duet-agent-bridge)
+
+어떤 AI 에이전트(Hermes·Claude Code·Codex·스크립트)든 Claude Duet에 일을 넘기고 결과를 받아오는 두 가지 경로입니다. Python·Node 내장 기능만 씁니다.
+
+- **Route A · Slack(기본 추천):** 공식 Slack 커넥터로 아이디어를 넘기고, Duet 예약 실행 결과를 첨부파일로 회수해 헤드리스 Chrome으로 자동 점검(JS 오류·빈 화면·스크린샷)
+- **Route B · 브라우저 직결:** 내가 로그인한 Chrome 창의 개인 Duet 채널에 바로 질문해 약 10초 만에 답 회수(macOS 3회 실측). 원장·중복 방지 키·일일 상한·PAUSE 파일로 보호
+- 오프라인 자체검사 Route A 7/7, Route B 15/15
+- 한계 명시: Route B는 비공식 웹 UI 자동화라 약관 위반·계정 제한 위험이 있고 화면이 바뀌면 깨질 수 있음. 영어 UI 선택자·macOS 외 OS·토큰 비교는 미실측
 
 ### [Aside Combination Jev](https://github.com/kims6305-bjk/aside-combination-jev)
 
@@ -267,6 +277,7 @@ I majored in accounting and hold a master's degree in big data. Since July 2017 
 - **[Remote Disk Scope](https://github.com/kims6305-bjk/remote-disk-scope)** — SSH-based disk snapshots, search and move-only organization with preview, duplicate detection and undo; no extra target-side tool installation, but SSH and Python are required. Remote macOS/Linux targets and real-device folder undo remain unverified.
 - **[Winbox MCP](https://github.com/kims6305-bjk/winbox-mcp)** — an SSH/stdIO MCP server for disposable Windows Sandbox trials, before/after snapshots and network-off execution; requires a supported Windows edition and a logged-in host desktop. Office add-in execution is unverified, and this is not a malware-containment guarantee.
 - **[AAPAP — ADB Android Phone Agent Pilot](https://github.com/kims6305-bjk/adb-android-phone-agent-pilot)** — lets an AI agent use a real Android phone over adb (launch apps, read the screen as text, tap by label, type any language). Messages send only with `send=True`; bank transfers stop at the confirm screen for human authentication. Pure Python stdlib.
+- **[Claude Duet Agent Bridge](https://github.com/kims6305-bjk/claude-duet-agent-bridge)** — hand work from any AI agent to Claude Duet two ways: the official Slack connector (recommended; results collected as attachments and render-checked in headless Chrome) or a direct browser route (~10 s answers, measured 3× on macOS). The direct route is unofficial web-UI automation with ToS risk. Stdlib only.
 - **[Openworld Social RPG](https://github.com/kims6305-bjk/openworld-social-rpg)** — a Three.js open-world social RPG with WebSocket multiplayer.
 
 Every public repo states its limits. Internal data and endpoints are never published; portfolios use synthetic data and anonymized results only. Private repositories are available on request.
