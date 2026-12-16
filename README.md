@@ -41,6 +41,7 @@
   <a href="https://github.com/kims6305-bjk/cinematic-html-deck"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kims6305-bjk&repo=cinematic-html-deck&theme=github_dark&hide_border=true" alt="cinematic-html-deck" width="49%" /></a>
   <a href="https://github.com/kims6305-bjk/adb-android-phone-agent-pilot"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kims6305-bjk&repo=adb-android-phone-agent-pilot&theme=github_dark&hide_border=true" alt="adb-android-phone-agent-pilot" width="49%" /></a>
   <a href="https://github.com/kims6305-bjk/claude-duet-agent-bridge"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kims6305-bjk&repo=claude-duet-agent-bridge&theme=github_dark&hide_border=true" alt="claude-duet-agent-bridge" width="49%" /></a>
+  <a href="https://github.com/kims6305-bjk/korean-web-ai-direct"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kims6305-bjk&repo=korean-web-ai-direct&theme=github_dark&hide_border=true" alt="korean-web-ai-direct" width="49%" /></a>
   <a href="https://github.com/kims6305-bjk/openworld-social-rpg"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kims6305-bjk&repo=openworld-social-rpg&theme=github_dark&hide_border=true" alt="openworld-social-rpg" width="49%" /></a>
 </p>
 
@@ -144,6 +145,16 @@ QuantLib 기반으로 원화 시장 평가 엔진을 묶고, 은행이 제시한
 - **Route B · 브라우저 직결:** 내가 로그인한 Chrome 창의 개인 Duet 채널에 바로 질문해 약 10초 만에 답 회수(macOS 3회 실측). 원장·중복 방지 키·일일 상한·PAUSE 파일로 보호
 - 오프라인 자체검사 Route A 7/7, Route B 15/15
 - 한계 명시: Route B는 비공식 웹 UI 자동화라 약관 위반·계정 제한 위험이 있고 화면이 바뀌면 깨질 수 있음. 영어 UI 선택자·macOS 외 OS·토큰 비교는 미실측
+
+### [Korean Web AI Direct](https://github.com/kims6305-bjk/korean-web-ai-direct)
+
+무료 한국어 웹 AI 세 곳(다음 이음큐브·SKT 에이닷·카카오 톡톡박사)에 스크립트나 AI 에이전트가 질문하게 하는 파이썬 파일 하나짜리 도구입니다. 화면 클릭 없이 웹 페이지가 부르는 내부 HTTP API를 그대로 호출합니다.
+
+- **이음큐브·에이닷:** 로그인 없이 표준 라이브러리만으로 호출(이음큐브는 출처 링크 포함)
+- **톡톡박사:** 쿠키를 파일로 꺼내지 않고, 로그인된 내 크롬 탭 안에서 요청 실행. 로그인이 풀리면 QR 이미지를 저장해 카카오톡 앱 스캔 한 번으로 복구
+- Claude Code·Codex·Hermes·OpenClaw에 스킬로 설치(`install.sh`, 네 곳 모두 스킬 목록 인식 확인). 질문에 비밀키·홈 경로가 섞이면 전송 전에 차단
+- 실측(맥 1대, 단발): 이음큐브 4~7초, 에이닷 1~2초, 톡톡박사 약 1초. 깨끗한 리눅스 박스(Python 3.8·3.13)에서 오프라인 테스트 6개 통과
+- 한계 명시: 공식 API가 아니라 언제든 바뀌거나 막힐 수 있음. 톡톡박사는 본인 카카오 계정을 쓰므로 과도한 자동 사용 시 계정 제한 위험
 
 ### [Aside Combination Jev](https://github.com/kims6305-bjk/aside-combination-jev)
 
@@ -278,6 +289,7 @@ I majored in accounting and hold a master's degree in big data. Since July 2017 
 - **[Winbox MCP](https://github.com/kims6305-bjk/winbox-mcp)** — an SSH/stdIO MCP server for disposable Windows Sandbox trials, before/after snapshots and network-off execution; requires a supported Windows edition and a logged-in host desktop. Office add-in execution is unverified, and this is not a malware-containment guarantee.
 - **[AAPAP — ADB Android Phone Agent Pilot](https://github.com/kims6305-bjk/adb-android-phone-agent-pilot)** — lets an AI agent use a real Android phone over adb (launch apps, read the screen as text, tap by label, type any language). Messages send only with `send=True`; bank transfers stop at the confirm screen for human authentication. Pure Python stdlib.
 - **[Claude Duet Agent Bridge](https://github.com/kims6305-bjk/claude-duet-agent-bridge)** — hand work from any AI agent to Claude Duet two ways: the official Slack connector (recommended; results collected as attachments and render-checked in headless Chrome) or a direct browser route (~10 s answers, measured 3× on macOS). The direct route is unofficial web-UI automation with ToS risk. Stdlib only.
+- **[Korean Web AI Direct](https://github.com/kims6305-bjk/korean-web-ai-direct)** — one Python file that lets scripts and AI agents ask three free Korean web AIs (Daum Eeumcube, SKT A., Kakao Toktok-baksa) through the internal HTTP APIs their pages use. Two engines need only the stdlib; Toktok runs inside your own logged-in Chrome tab (no cookie files) and recovers an expired login with one KakaoTalk QR scan. Installs as a skill for Claude Code, Codex, Hermes and OpenClaw. Unofficial APIs that may change or be blocked at any time.
 - **[Openworld Social RPG](https://github.com/kims6305-bjk/openworld-social-rpg)** — a Three.js open-world social RPG with WebSocket multiplayer.
 
 Every public repo states its limits. Internal data and endpoints are never published; portfolios use synthetic data and anonymized results only. Private repositories are available on request.
